@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body,html{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    background-image: url("https://images.openai.com/static-rsc-4/MpqkBFmbp7FuhelMyGZDTDc9ClQtZOL9M9yV4k2eORMRfv9QJp64Sxe52FPxrtRnRfs1yUbteqGSgsL5B5z4pCl_VJgoOO5boC3BMIBLYnP67K4ZuNNZDX5aZUEQOUthVoORT3v3PpFBwIO2FlGSrHuYT9XsqcdtnTRHJSFJTVwaIh4tVXMsgJqUYXvBAv-F?purpose=fullsize");
+    background-size: cover;
+    background-position: center;
+    cursor: none;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+}
+
+#cursor{
+    position: fixed;
+    height: 50px;
+    transform: translate(-50%,-50%);
+    pointer-events: none;
+    filter: drop-shadow(0 0 12px rgba(0, 150, 255, 0.8));
+
+}
